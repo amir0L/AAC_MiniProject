@@ -168,7 +168,10 @@ pip install --upgrade networkx
 
 ## 👤 Auteur
 
-[Votre Nom]  
+Allag Amir taqiyeddine
+Bendib Mohamed Nadhir
+Cheniti Moussa
+
 Master 1 Informatique Quantique  
 Université Sétif 1  
 
@@ -178,7 +181,7 @@ Ce projet est réalisé dans le cadre du module Advanced Algorithms and Complexi
 
 ## 📧 Contact
 
-Pour toute question, veuillez contacter : [votre.email@example.com]
+Pour toute question, veuillez contacter : [amirallag2@gmail.com]
 
 ---
 

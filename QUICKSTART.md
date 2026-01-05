@@ -4,8 +4,7 @@
 
 ### 1. Cloner le dépôt
 ```bash
-git clone [VOTRE_URL_GITHUB]
-cd mini-projet-diffusion-distribuee
+git clone [https://github.com/amir0L/AAC_MiniProject.git]
 ```
 
 ### 2. Installer les dépendances
@@ -30,12 +29,6 @@ mini-projet-diffusion-distribuee/
 ├── requirements.txt            # Dépendances Python
 ├── README.md                   # Documentation complète
 ├── QUICKSTART.md              # Ce fichier
-│
-└── resultats/                 # Dossier généré automatiquement
-    ├── reseau.png
-    ├── comparaison.png
-    ├── scalabilite.png
-    └── [autres graphiques...]
 ```
 
 ---
@@ -249,7 +242,7 @@ mv *.png resultats/
 Pour toute question :
 1. Consultez d'abord le `README.md` complet
 2. Vérifiez les erreurs communes ci-dessus
-3. Contactez : [votre.email@univ-setif.dz]
+3. Contactez : [amirallag2@gmail.com]
 
 ---
 
@@ -263,7 +256,3 @@ python -c "from broadcast_optimise import Reseau; r = Reseau(10); print('✓ Ins
 Si vous voyez `✓ Installation OK`, tout est prêt !
 
 ---
-
-**Bon courage pour votre projet ! 🎯**
-
-*Dernière mise à jour : 5 janvier 2026*
